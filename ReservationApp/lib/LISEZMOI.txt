@@ -1,0 +1,2 @@
+Placer ici le driver : h2-2.x.x.jar
+(Maven Central : com.h2database:h2)
